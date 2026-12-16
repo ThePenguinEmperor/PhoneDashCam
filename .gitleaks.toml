@@ -1,0 +1,20 @@
+title = "PhoneDashCam gitleaks config"
+
+[extend]
+useDefault = true
+
+# Flag Tailscale CGNAT addresses (100.64.0.0/10) and MagicDNS names.
+[[rules]]
+id = "tailscale-ip"
+description = "Tailscale 100.64.0.0/10 address"
+regex = '''\b100\.(6[4-9]|[7-9][0-9]|1[01][0-9]|12[0-7])\.\d{1,3}\.\d{1,3}\b'''
+
+[[rules]]
+id = "tailscale-magicdns"
+description = "Tailscale MagicDNS hostname"
+regex = '''\b[a-z0-9-]+\.[a-z0-9-]+\.ts\.net\b'''
+
+[[rules]]
+id = "tailscale-authkey"
+description = "Tailscale auth or API key"
+regex = '''tskey-[a-z]+-[A-Za-z0-9-]{10,}'''

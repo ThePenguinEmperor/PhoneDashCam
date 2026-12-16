@@ -1,0 +1,55 @@
+# ---- Secrets and local config (NEVER commit) ----
+secrets.properties
+*.secrets.properties
+local.properties
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+keystore.properties
+signing.properties
+google-services.json
+tailscale*.json
+tailscale*.conf
+*.authkey
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# ---- Android / Gradle ----
+.gradle/
+build/
+*/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+output.json
+release/
+
+# ---- IDE ----
+.idea/
+*.iml
+.vscode/
+.fleet/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- Logs and footage (may contain location/personal data) ----
+*.log
+*.hprof
+*.mp4
+*.mkv
+*.mov
+*.gpx
+footage/
+recordings/
