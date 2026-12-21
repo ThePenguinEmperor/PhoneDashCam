@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <SurfaceView
+        android:id="@+id/preview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <TextView
+        android:id="@+id/text_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/panel_glass"
+        android:textColor="@color/text"
+        android:layout_margin="12dp"
+        android:lineSpacingExtra="3dp"
+        android:padding="12dp"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/text_timer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/panel_glass"
+        android:textColor="@color/text"
+        android:layout_gravity="top|end"
+        android:layout_margin="12dp"
+        android:drawableStart="@drawable/dot_record"
+        android:drawablePadding="8dp"
+        android:fontFeatureSettings="tnum"
+        android:gravity="center_vertical"
+        android:padding="12dp"
+        android:textSize="20sp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/text_notice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/panel_glass"
+        android:textColor="@color/text"
+        android:layout_gravity="center"
+        android:layout_margin="24dp"
+        android:padding="16dp"
+        android:textSize="16sp"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="16dp"
+        android:gravity="center_vertical">
+
+        <View
+            android:id="@+id/button_record"
+            android:layout_width="84dp"
+            android:layout_height="84dp"
+            android:background="@drawable/button_record"
+            android:focusable="true" />
+
+        <TextView
+            android:id="@+id/button_pin"
+            android:layout_width="wrap_content"
+            android:layout_height="64dp"
+            android:layout_marginStart="24dp"
+            android:background="@drawable/button_pin"
+            android:drawableStart="@drawable/ic_pin"
+            android:drawablePadding="8dp"
+            android:drawableTint="@color/background"
+            android:gravity="center"
+            android:paddingHorizontal="20dp"
+            android:text="@string/action_pin"
+            android:textColor="@color/background"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</FrameLayout>

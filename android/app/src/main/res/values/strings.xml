@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DashCam</string>
+    <string name="tab_record">Record</string>
+    <string name="tab_history">History</string>
+    <string name="tab_events">Events</string>
+    <string name="tab_settings">Settings</string>
+
+    <string name="action_start">Start recording</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_pin">Pin event</string>
+    <string name="pin_done">Event pinned. This clip will be kept.</string>
+    <string name="pin_not_recording">Start recording first.</string>
+    <string name="camera_missing">Allow the camera in the phone settings first.</string>
+    <string name="notice_no_permission">DashCam needs the camera permission.</string>
+    <string name="notice_camera_busy">No picture from the camera. Trying again.</string>
+    <string name="no_lens">No usable camera</string>
+    <string name="no_storage">No storage found</string>
+    <string name="status_video">Lens %1$d&#176;, %2$dp</string>
+    <string name="status_storage">%1$s free, about %2$d h</string>
+    <string name="status_gps_off">GPS not allowed</string>
+    <string name="status_gps_searching">GPS searching</string>
+    <string name="status_gps_fixed">GPS ready</string>
+    <string name="status_battery">Battery %1$d%%, %2$d&#176;C</string>
+
+    <string name="channel_name">Recording</string>
+    <string name="recording_title">Recording</string>
+    <string name="failed_title">Recording stopped</string>
+    <string name="failed_text">Clips cannot be saved. Check the free space.</string>
+
+    <string name="channel_events">Events</string>
+    <string name="channel_updates">Updates</string>
+    <string name="guard_title">Watching</string>
+    <string name="waiting_title">DashCam is waiting</string>
+    <string name="waiting_hot">The phone is too hot. Recording starts again when it cools down.</string>
+    <string name="waiting_low">The battery is almost empty. Recording starts again when it charges.</string>
+    <string name="waiting_hours">Outside the armed hours</string>
+    <string name="waiting_pc">Ready for your PC</string>
+    <string name="mode_drive">Dash cam</string>
+    <string name="mode_guard">Security camera</string>
+    <string name="mode_drive_long">Dash cam, records everything</string>
+    <string name="mode_guard_long">Security camera, saves only movement and bumps</string>
+    <string name="status_pc">PC connected</string>
+
+    <string name="update_title">DashCam build %1$d is ready</string>
+    <string name="update_text">Tap to install it from your PC</string>
+    <string name="update_stop_first">Stop recording first, then tap the update again.</string>
+    <string name="update_allow">Allow DashCam to install apps, then tap the update again.</string>
+    <string name="update_loading">Getting the update from your PC...</string>
+    <string name="update_failed">The update failed. Connect to your PC and try again.</string>
+    <string name="install_title">Update downloaded</string>
+    <string name="install_text">Tap to install it</string>
+
+    <string name="history_empty">No clips yet.</string>
+    <string name="day_before">Previous day</string>
+    <string name="day_after">Next day</string>
+    <string name="play">Play or pause</string>
+    <string name="back_10">Back 10 seconds</string>
+    <string name="forward_10">Forward 10 seconds</string>
+    <string name="cut_start">Cut from here</string>
+    <string name="cut_end">Cut to here</string>
+    <string name="cut_too_short">Move the timeline first. The part is too short.</string>
+    <string name="cut_saving">Saving the part...</string>
+    <string name="cut_done">Saved. Find it under Events.</string>
+    <string name="cut_failed">This part could not be saved. Clips with different video settings cannot be joined.</string>
+
+    <string name="events_empty">No events yet. Pin one while recording.</string>
+    <string name="event_manual">Pinned by hand</string>
+    <string name="event_crash">Crash</string>
+    <string name="event_hit">Hard hit</string>
+    <string name="event_bump">Bump while standing</string>
+    <string name="event_moved">Phone was moved</string>
+    <string name="event_covered">Lens was covered</string>
+    <string name="event_power">Power was cut</string>
+    <string name="event_motion">Movement</string>
+    <string name="event_saved">Saved part</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="unpin">Unpin</string>
+    <string name="delete_saved_question">Delete this saved part? This cannot be undone.</string>
+    <string name="unpin_question">Unpin this clip? The clip stays, but may be deleted later to make room.</string>
+
+    <string name="setting_lens">Lens</string>
+    <string name="setting_size">Resolution</string>
+    <string name="setting_format">Video format</string>
+    <string name="setting_clip">Clip length</string>
+    <string name="setting_storage">Save to</string>
+    <string name="setting_keep">Keep clips for</string>
+    <string name="setting_overlay">Time and place on the video</string>
+    <string name="setting_overlay_hint">Shown on every frame</string>
+    <string name="setting_sound">Record sound</string>
+    <string name="setting_sound_hint">Uses the phone microphone</string>
+    <string name="lens_widest">Widest, %1$d&#176;</string>
+    <string name="lens_other">%1$d&#176;</string>
+    <string name="format_hevc">HEVC, smaller files</string>
+    <string name="format_avc">H.264, plays everywhere</string>
+    <string name="volume_phone">Phone</string>
+    <string name="volume_card">SD card</string>
+    <string name="volume_free">%1$s, %2$s free</string>
+    <string name="setting_crash">Crash detection</string>
+    <string name="level_off">Off</string>
+    <string name="level_low">Low, only strong hits</string>
+    <string name="level_normal">Normal</string>
+    <string name="level_high">High, also lighter hits</string>
+    <string name="setting_mode">Use as</string>
+    <string name="setting_motion">Movement to notice</string>
+    <string name="motion_large">Only large things</string>
+    <string name="motion_small">Small things too</string>
+    <string name="setting_hours">Armed hours</string>
+    <string name="hours_always">Always</string>
+    <string name="hours_from">Armed from</string>
+    <string name="hours_to">Armed until</string>
+    <string name="setting_pc">Your PC</string>
+    <string name="pc_none">Not paired. Tap to pair.</string>
+    <string name="pc_connected">Connected</string>
+    <string name="pc_away">Paired, not connected now</string>
+    <string name="pc_forget">Forget</string>
+    <string name="pc_forget_question">Forget this PC? Backups and live view stop.</string>
+    <string name="pair_text">Open DashCam on your PC and choose Pair a phone.</string>
+    <string name="pair_scan">Scan code</string>
+    <string name="pair_type">Type code</string>
+    <string name="pair_ok">Pair</string>
+    <string name="pair_scan_hint">Point the camera at the code on your PC.</string>
+    <string name="pair_done">Paired with your PC.</string>
+    <string name="pair_wrong">That is not a DashCam code.</string>
+    <string name="setting_standby">Stay ready for the PC</string>
+    <string name="setting_standby_hint">Lets the PC open the camera while nothing records. Uses more battery.</string>
+    <string name="about">About</string>
+    <string name="about_text">DashCam %1$s. Free software under GPL-3.0. Began as a fork of FadCam by anonfaded. Uses AndroidX Media3 and ZXing (Apache 2.0).</string>
+
+    <plurals name="minutes">
+        <item quantity="one">%1$d minute</item>
+        <item quantity="other">%1$d minutes</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+</resources>
