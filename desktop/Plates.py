@@ -1,11 +1,16 @@
 """Reads licence plates with FastALPR, and decides which readings are the same plate."""
 
 import re
+import pathlib
 import statistics
 from collections import Counter
 
+import Paths
+
 try:
     from fast_alpr import ALPR
+    from fast_plate_ocr.inference import hub as reader_hub
+    from open_image_models.detection.core import hub as finder_hub
 except ImportError:
     ALPR = None
 
@@ -44,6 +49,9 @@ class Plates:
     is_ready = ALPR is not None
 
     def __init__(self):
+        folder = pathlib.Path(Paths.in_app("models", "fast-alpr", "x")).parent
+        reader_hub.MODEL_CACHE_DIR = folder
+        finder_hub.MODEL_CACHE_DIR = folder
         self._reader = ALPR(detector_model="yolo-v9-t-384-license-plate-end2end", ocr_model="cct-xs-v2-global-model")
 
     # region reading
