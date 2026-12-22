@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>DashCam</title>
+    <link rel="stylesheet" href="css/DashCamStyles.css">
+</head>
+<body>
+    <header class="top_bar">
+        <nav class="top_tabs" id="tabs">
+            <button data-page="live">Live</button>
+            <button data-page="history">History</button>
+            <button data-page="events">Events</button>
+            <button data-page="seen">Seen</button>
+            <button data-page="settings">Settings</button>
+        </nav>
+        <div class="top_state"><span class="top_dot" id="dot"></span><span id="phone_line"></span></div>
+    </header>
+    <p class="top_problem" id="problem" hidden></p>
+
+    <main>
+        <section id="page_live">
+            <div class="live_frame">
+                <img id="live_picture" alt="Live view" hidden>
+                <div class="live_zones" id="zone_grid" hidden></div>
+                <p class="page_hint" id="live_hint"></p>
+            </div>
+            <div class="live_buttons">
+                <button id="record_button">Start recording</button>
+                <button id="light_button">Light</button>
+                <button id="pin_button">Mark event</button>
+            </div>
+            <dl class="live_facts" id="live_facts"></dl>
+        </section>
+
+        <section id="page_history" hidden>
+            <div class="history_bar">
+                <select id="day_list" aria-label="Day"></select>
+                <span id="day_time"></span>
+                <button id="export_button">Export clip</button>
+            </div>
+            <video id="player" controls></video>
+            <div class="history_line" id="day_line"></div>
+            <div class="history_hours" id="day_hours"></div>
+            <div class="history_seen" id="clip_seen"></div>
+        </section>
+
+        <section id="page_events" hidden><div id="event_list"></div></section>
+
+        <section id="page_seen" hidden>
+            <div class="seen_bar">
+                <input id="seen_text" type="search" aria-label="Search" placeholder="Name, plate, or thing such as car">
+                <select id="seen_kind" aria-label="Kind">
+                    <option value="">Everything</option>
+                    <option value="plate">Plates</option>
+                    <option value="face">Faces</option>
+                    <option value="object">People and vehicles</option>
+                </select>
+                <button id="look_button">Look through all clips now</button>
+            </div>
+            <div id="seen_list" class="seen_grid"></div>
+        </section>
+
+        <section id="page_settings" hidden>
+            <div class="settings_block">
+                <h2>Phone</h2>
+                <button id="pair_button">Pair a phone</button>
+                <button id="new_code_button">Make a new code</button>
+                <div id="pair_box" hidden>
+                    <div class="settings_code" id="pair_picture"></div>
+                    <p>On the phone, open DashCam, then Settings, Your PC, Scan code. Phone and PC must be on the same Wi-Fi.</p>
+                    <input id="pair_text" readonly aria-label="Code to type">
+                </div>
+            </div>
+            <div class="settings_block" id="phone_settings"></div>
+            <div class="settings_block" id="pc_settings"></div>
+        </section>
+    </main>
+    <script src="js/DashCamPage.js"></script>
+</body>
+</html>

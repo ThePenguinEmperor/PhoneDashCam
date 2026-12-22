@@ -2,7 +2,7 @@
 
 Turn an old Android phone into a battery-saving, always-on dashcam.
 
-> Status: the Android app works, but has not had a long drive yet. The PC app follows. See [android](android/README.md).
+> Status: the Android app works, but has not had a long drive yet. See [android](android/README.md) and [desktop](desktop/README.md).
 
 ## Goals
 
@@ -24,7 +24,8 @@ Turn an old Android phone into a battery-saving, always-on dashcam.
 - [x] Timeline, events, cutting on the phone
 - [x] Crash detection and security camera mode
 - [x] Encrypted link to one paired PC, app updates from that PC
-- [ ] PC app: backup, live view, light, licence plates
+- [x] PC app: backup, live view, light, events, timeline ([desktop](desktop/README.md))
+- [ ] Plate, object and face recognition on the PC: written, not tried yet
 - [ ] Recording with a second, sharper lens for plates
 
 ## Privacy and secrets
