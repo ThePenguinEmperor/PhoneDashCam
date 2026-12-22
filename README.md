@@ -2,7 +2,7 @@
 
 Turn an old Android phone into a battery-saving, always-on dashcam.
 
-> Status: early planning. No app code yet. Contributions and ideas welcome.
+> Status: the Android app works, but has not had a long drive yet. See [android](android/README.md) and [desktop](desktop/README.md).
 
 ## Goals
 
@@ -19,14 +19,14 @@ Turn an old Android phone into a battery-saving, always-on dashcam.
 
 ## Roadmap
 
-1. Survey existing open-source Android dashcam projects to reuse as a base.
-2. Core recorder: foreground service, segmented clips, loop storage.
-3. Timestamp overlay and GPS/time metadata.
-4. Power-saving standby mode.
-5. Timeline and event views, recut tool.
-6. Tailscale sync to PC.
-7. Multi-lens capture (wide + tele).
-8. Collision / event detection.
+- [x] Recorder: foreground service, clips, loop storage, widest lens
+- [x] Time and GPS on the picture and in the file
+- [x] Timeline, events, cutting on the phone
+- [x] Crash detection and security camera mode
+- [x] Encrypted link to one paired PC, app updates from that PC
+- [x] PC app: backup, live view, light, events, timeline ([desktop](desktop/README.md))
+- [ ] Plate, object and face recognition on the PC: written, not tried yet
+- [ ] Recording with a second, sharper lens for plates
 
 ## Privacy and secrets
 
@@ -37,8 +37,11 @@ This repo is public. **Never commit** Tailscale IPs or hostnames, passwords, API
 - A [gitleaks](https://github.com/gitleaks/gitleaks) check runs on every push and pull request.
 - Optional local guard: `pip install pre-commit && pre-commit install`.
 
-Footage stays on the device and your own PC. Nothing is sent to third-party servers.
+Footage stays on the device and your own PC. The app connects only to the PC that you pair.
 
 ## License
 
-[Apache-2.0](LICENSE)
+[GPL-3.0](LICENSE). The first scaffold of this repo was Apache-2.0.
+
+The Android app began as a modified copy of [FadCam](https://github.com/anonfaded/FadCam) by anonfaded (GPL-3.0),
+taken at commit `f3d39f0ae7d2d5e5f5cbe3c45f798ad194bab8ae`. It was rewritten in December 2026. It uses AndroidX Media3 and ZXing (both Apache-2.0).
